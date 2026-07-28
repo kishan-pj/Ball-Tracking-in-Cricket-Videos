@@ -1,14 +1,27 @@
-Project Overview
-This project focuses on detecting and tracking a cricket ball in match videos using Artificial Intelligence (AI), Computer Vision, and Deep Learning techniques. The objective is to automatically detect the cricket ball in each video frame and visualize its trajectory for sports analytics applications.
-The cricket ball is one of the smallest and fastest-moving objects in a cricket video, often occupying less than 15 pixels in a frame. Factors such as motion blur, player occlusion, varying lighting conditions, and complex backgrounds make accurate detection a challenging computer vision problem.
-To address this challenge, a custom dataset was created by extracting frames from cricket videos, manually annotating the cricket ball using Roboflow, training a deep learning object detection model, and performing inference on unseen videos. The detected ball positions were then used to generate an initial trajectory visualization.
+# AI-Based Cricket Ball Detection and Trajectory Tracking
 
-Features
-1. Cricket Ball Detection
-2. Ball Trajectory Tracking
+## Project Overview
 
-Project Work Flow 
+This project focuses on detecting and tracking a cricket ball in match videos using **Artificial Intelligence (AI)**, **Computer Vision**, and **Deep Learning**. The objective is to automatically detect the cricket ball in each video frame and visualize its trajectory for sports analytics applications.
 
+The cricket ball is one of the smallest and fastest-moving objects in a cricket video, often occupying **less than 15 pixels** in a frame. Factors such as motion blur, player occlusion, varying lighting conditions, and complex backgrounds make accurate detection a challenging computer vision problem.
+
+To address this challenge, a custom dataset was created by extracting frames from cricket videos, manually annotating the cricket ball using **Roboflow**, training a deep learning object detection model, and performing inference on unseen videos. The detected ball positions were then used to generate an initial trajectory visualization.
+
+---
+
+## Features
+
+- Cricket Ball Detection
+- Bounding Box Detection
+- Ball Trajectory Tracking
+
+
+---
+
+## Project Workflow
+
+```text
 Input Cricket Video
         │
         ▼
@@ -31,64 +44,101 @@ Trajectory Tracking
         │
         ▼
 Output Video
+```
 
+---
 
+## Technologies Used
 
-Technologies Used
-Programming Language
-Python 
+### Programming Language
 
-Libraries
-OpenCV
-Roboflow Inference SDK
-OS
+- Python
 
-Tools
-Roboflow
-Visual Studio Code
-Jupyter Notebook
-Git & GitHub
+### Libraries
 
-Dataset Preparation
+- OpenCV
+- Roboflow Inference SDK
+- OS
+
+### Tools
+
+- Roboflow
+- Visual Studio Code
+- Jupyter Notebook
+- Git & GitHub
+
+---
+
+## Dataset Preparation
 
 The dataset preparation process consists of the following steps:
 
-Collect cricket videos.
-Extract video frames using OpenCV.
-Upload extracted frames to Roboflow.
-Manually annotate the cricket ball using bounding boxes.
-Split the dataset into training, validation, and testing sets.
-Train the object detection model.
+1. Collect cricket videos.
+2. Extract video frames using OpenCV.
+3. Upload extracted frames to Roboflow.
+4. Manually annotate the cricket ball using bounding boxes.
+5. Split the dataset into training, validation, and testing sets.
+6. Train the object detection model.
 
-Ball Detection Process
+---
+
+## Ball Detection Process
+
 The detection pipeline performs the following operations:
 
-•	Load the trained Roboflow model.
-•	Read the input video frame by frame.
-•	Perform deep learning inference.
-•	Detect the cricket ball.
-•	Draw bounding boxes around detected balls.
-•	Display confidence scores.
-•	Save the annotated video.
+- Load the trained Roboflow model.
+- Read the input video frame by frame.
+- Perform deep learning inference.
+- Detect the cricket ball.
+- Draw bounding boxes around detected balls.
+- Display confidence scores.
+- Save the annotated output video.
 
+---
+
+## Project Structure
+
+```text
 Cricket-Ball-Detection/
 │
 ├── videos/
-│   ├── video64.MP4
+│   └── video64.MP4
 │
 ├── frames/
 │   └── video01/
 │
 ├── trajectory/
-│   ├── trajectory_output.mp4
+│   └── trajectory_output.mp4
 │
 ├── output/
 │   └── output.mp4
 │
 ├── first.ipynb
 ├── requirements.txt
-├── README.md
+└── README.md
+```
 
-Project Outcome
-This project demonstrates the feasibility of using computer vision and deep learning for automated cricket ball detection in match videos. A custom annotated dataset was used to train an object detection model capable of identifying the cricket ball and generating an initial trajectory visualization. The project provides a strong foundation for future work on more accurate and robust cricket ball tracking systems for sports analytics.
+---
 
+## Project Outcome
+
+This project demonstrates the feasibility of using **Computer Vision** and **Deep Learning** for automated cricket ball detection in match videos. A custom annotated dataset was used to train an object detection model capable of detecting the cricket ball and generating an initial trajectory visualization. The developed workflow provides a foundation for future improvements in cricket ball tracking and sports analytics applications.
+
+---
+
+## Future Improvements
+
+- Improve trajectory accuracy using Kalman Filter.
+- Generate smoother trajectory curves.
+- Increase the dataset size for better detection performance.
+- Compare different object detection models (YOLO, RF-DETR, Faster R-CNN).
+- Estimate ball speed and bounce point.
+- Improve robustness under motion blur and player occlusion.
+
+---
+
+## Author
+
+**Kishan Prasad Jaiswal**
+
+MSc Artificial Intelligence
