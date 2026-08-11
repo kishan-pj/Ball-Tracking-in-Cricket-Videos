@@ -85,22 +85,22 @@ The detection pipeline performs the following operations during inference:
 * Display confidence scores.
 * Save the annotated output video.
 
+
 ---
 
 ## Project Structure
 ```text
-Cricket-Ball-Detection/
-├── videos/
-│   └── video64.MP4
+BALL_TRACKING IN CRICKET VIDEOS/
+├── dataset/
 ├── frames/
-│   └── video01/
 ├── trajectory/
-│   └── trajectory_output.mp4
-├── output/
-│   └── output.mp4
+│   └── trajectory ouputs video link.txt
+├── Video detection output/
+│   └── Ball detection outputs video link.txt
+├── .gitignore
 ├── first.ipynb
-├── requirements.txt
-└── README.md
+├── readme.md
+└── requirements.txt
 ```
 
 ---
